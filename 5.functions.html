@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Functions Assignment</title>
+</head>
+<body>
+    <h1>JavaScript Functions Example</h1>
+
+    <script>
+        // 1️ Function to add two numbers
+        function addNumbers(a, b) {
+            return a + b;
+        }
+        console.log("Addition of 5 + 3:", addNumbers(5, 3));
+
+        // 2️ Function Expression to multiply two numbers
+        const multiplyNumbers = function(a, b) {
+            return a * b;
+        }
+        console.log("Multiplication of 5 * 3:", multiplyNumbers(5, 3));
+
+        // 3️ Arrow Function to subtract two numbers
+        const subtractNumbers = (a, b) => a - b;
+        console.log("Subtraction of 5 - 3:", subtractNumbers(5, 3));
+
+        // 4️ Function with parameters and return a value
+        function greetUser(name) {
+            return "Hello, " + name + "!";
+        }
+        console.log(greetUser("Rithi"));
+
+        // 5️ Demonstrating Global vs Local Scope
+        let globalVar = "I am a global variable";
+
+        function showScope() {
+            let localVar = "I am a local variable";
+            console.log(globalVar); // Accessible here
+            console.log(localVar);  // Accessible here
+        }
+
+        showScope();
+        console.log(globalVar); // Accessible here
+        // console.log(localVar); // ❌ Error! localVar is not accessible here
+
+    </script>
+</body>
+</html>
